@@ -1,0 +1,37 @@
+{
+  "name": "taskpaper-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for TaskPaper plain text files",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "taskpaper-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "taskpaper",
+    "model-context-protocol",
+    "plain-text",
+    "todo"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brokosz/taskpaper-mcp"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
